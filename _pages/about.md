@@ -18,21 +18,19 @@ I'm currently a senior undergraduate student at Tongji University and I'm expect
 
 **Doctor of Philosophy** · *Sep. 2027 – Jun. 2032*
 
-- Chemical Engineering and Technology
+**Chemical Engineering and Technology**
 
 ### <img src="/images/logos/ntu.svg" class="uni-logo" alt=""> National Taiwan University
 
 **Exchange Student** · *Feb. 2024 – Jun. 2024*
 
-- Mechanical Engineering
-- GPA 3.67 / 4.30
+**Mechanical Engineering**
 
 ### <img src="/images/logos/tongji.svg" class="uni-logo" alt=""> Tongji University
 
 **Bachelor of Engineering** · *Sep. 2022 – Jun. 2027*
 
-- Automotive Engineering, Automotive Power Engineering
-- GPA 4.30 / 5.00; Comprehensive rank 15/157
+**Automotive Engineering, Automotive Power Engineering**
 
 ## Research Experiences
 
@@ -84,23 +82,21 @@ Areas that fascinate me include the simulation, design, and optimization of rech
 
 ### <img src="/images/logos/tsinghua.svg" class="uni-logo" alt=""> 清华大学
 
-**博士研究生** · *2027.09 – 2032.06*
+**工学博士** · *2027.09 – 2032.06*
 
-- 主修化学工程与技术
+**主修化学工程与技术**
 
 ### <img src="/images/logos/ntu.svg" class="uni-logo" alt=""> 台湾大学
 
 **交换生** · *2024.02 – 2024.06*
 
-- 主修机械工程学
-- GPA 3.67 / 4.30
+**主修机械工程学**
 
 ### <img src="/images/logos/tongji.svg" class="uni-logo" alt=""> 同济大学
 
 **工学学士** · *2022.09 – 2027.06*
 
-- 主修车辆工程（汽车），车用动力工程方向
-- GPA 4.30 / 5.00 · 综合排名 15/157
+**主修车辆工程（汽车），车用动力工程方向**
 
 ## 科研经历
 
