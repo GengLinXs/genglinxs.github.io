@@ -342,6 +342,15 @@ sup {
   text-indent: 2em;
 }
 
+.page__content .home-intro p:not([style*="center"]),
+.page__content .news-card p:not([style*="center"]) {
+  text-indent: 0;
+}
+
+.page__content .blog-intro p {
+  margin-bottom: 0.5em;
+}
+
 li ul,
 li ol {
   margin-top: 0.5em;

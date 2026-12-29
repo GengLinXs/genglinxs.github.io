@@ -5,7 +5,7 @@ title_zh: "随笔"
 author_profile: true
 ---
 
-<div class="en-only" markdown="1">
+<div class="en-only blog-intro" markdown="1">
 
 My research interest covers a wide range of fields, including rechargeable ion batteries, hydrogen, fuel cells and water electrolysis, the systematic design and modification of energy storage facilities, and AI4Energy. Besides scientific research, I also like to jot down my random thoughts from time to time.
 
@@ -18,7 +18,7 @@ You can find some of my formatted notes on my personal WeChat official account b
 
 </div>
 
-<div class="zh-only" markdown="1">
+<div class="zh-only blog-intro" markdown="1">
 
 我的研究兴趣涵盖多个领域，包括可充电离子电池、氢燃料电池与电解水、储能器件与系统的设计与优化，以及AI4Energy。除了科研之外，我也喜欢偶尔写一些随笔。
 
