@@ -3,6 +3,11 @@
   {% assign badge_url = '/publications/' %}
   {% assign cover = item.image %}
   {% assign desc = item.short_citation | markdownify | strip_html %}
+{% elsif item.type == 'News' %}
+  {% assign badge = 'News' %}
+  {% assign badge_url = '/' %}
+  {% assign cover = item.cover %}
+  {% assign desc = item.excerpt %}
 {% elsif item.type == 'Note' %}
   {% assign badge = 'Note' %}
   {% assign badge_url = '/resources/' %}
