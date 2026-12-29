@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-<div class="en-only" markdown="1">
+<div class="en-only home-intro" markdown="1">
 
 I'm currently a senior undergraduate student at Tongji University and I'm expected to join Tsinghua University in 2027.
 
@@ -16,20 +16,17 @@ I'm currently a senior undergraduate student at Tongji University and I'm expect
 
 ### <img src="/images/logos/tsinghua.svg" class="uni-logo" alt=""> Tsinghua University
 
-**Doctor of Philosophy** · *Sep. 2027 – Jun. 2032*
-
+**Doctor of Philosophy** · *Sep. 2027 – Jun. 2032*  
 **Chemical Engineering and Technology**
 
 ### <img src="/images/logos/ntu.svg" class="uni-logo" alt=""> National Taiwan University
 
-**Exchange Student** · *Feb. 2024 – Jun. 2024*
-
+**Exchange Student** · *Feb. 2024 – Jun. 2024*  
 **Mechanical Engineering**
 
 ### <img src="/images/logos/tongji.svg" class="uni-logo" alt=""> Tongji University
 
-**Bachelor of Engineering** · *Sep. 2022 – Jun. 2027*
-
+**Bachelor of Engineering** · *Sep. 2022 – Jun. 2027*  
 **Automotive Engineering, Automotive Power Engineering**
 
 ## Research Experiences
@@ -40,7 +37,7 @@ Areas that fascinate me include the simulation, design, and optimization of rech
 
 **Ph.D. Student** · *Sep. 2026 – Present*
 
-- Division of New Energy Material and Chemical Engineering, supervised by Prof. Li Wang.
+- Division of New Energy Material and Chemical Engineering, supervised by Associate Research Professor Li Wang.
 - Numerical modeling and simulation of thermal runaway behaviors of Ni-rich batteries and battery packs.
 
 ### <img src="/images/logos/nus.svg" class="uni-logo" alt=""> National University of Singapore — College of Design and Engineering
@@ -74,7 +71,7 @@ Areas that fascinate me include the simulation, design, and optimization of rech
 
 </div>
 
-<div class="zh-only" markdown="1">
+<div class="zh-only home-intro" markdown="1">
 
 我目前是同济大学的一名本科生，预计将于2027年进入清华大学直接攻读博士学位。
 
@@ -82,20 +79,17 @@ Areas that fascinate me include the simulation, design, and optimization of rech
 
 ### <img src="/images/logos/tsinghua.svg" class="uni-logo" alt=""> 清华大学
 
-**工学博士** · *2027.09 – 2032.06*
-
+**工学博士** · *2027.09 – 2032.06*  
 **主修化学工程与技术**
 
 ### <img src="/images/logos/ntu.svg" class="uni-logo" alt=""> 台湾大学
 
-**交换生** · *2024.02 – 2024.06*
-
+**交换生** · *2024.02 – 2024.06*  
 **主修机械工程学**
 
 ### <img src="/images/logos/tongji.svg" class="uni-logo" alt=""> 同济大学
 
-**工学学士** · *2022.09 – 2027.06*
-
+**工学学士** · *2022.09 – 2027.06*  
 **主修车辆工程（汽车），车用动力工程方向**
 
 ## 科研经历
@@ -106,7 +100,7 @@ Areas that fascinate me include the simulation, design, and optimization of rech
 
 **博士研究生** · *2026.09 – 至今*
 
-- 新型能源及材料化工研究室，导师王莉副教授。
+- 新型能源及材料化工研究室，导师王莉副研究员。
 - 富镍电池及电池组热失控行为的数值建模与仿真。
 
 ### <img src="/images/logos/nus.svg" class="uni-logo" alt=""> 新加坡国立大学 — 设计与工程学院
