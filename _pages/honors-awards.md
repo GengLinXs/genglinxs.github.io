@@ -10,7 +10,6 @@ author_profile: true
 ## Honorary Titles
 
 - Tongji University Undergraduate Academic Star (Pacesetter)
-
 - Outstanding Secretary, Tongji Students’ Union, 2025
 - Outstanding Student, Tongji University, 2024
 - Outstanding Leader, Tongji Students’ Union, 2025
@@ -40,7 +39,6 @@ author_profile: true
 ## 荣誉称号
 
 - 同济大学本科生学术之星（标兵）
-
 - 同济大学学生会优秀干事，2025
 - 同济大学优秀学生，2024
 - 同济大学学生会优秀部长，2025
