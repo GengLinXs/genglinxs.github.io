@@ -12,17 +12,10 @@
       <span class="en-only">Questions &amp; Answers</span>
       <span class="zh-only">匿名问答</span>
     </h2>
-    {% if qa_mode == "home" %}
     <p class="qa-board__desc">
       <span class="en-only">If there's anything you'd like to tell me, please feel free to speak your mind. I'll reply here.<br />This feature is completely anonymous.</span>
       <span class="zh-only">如果有什么想对我说的请畅所欲言，我会在这里回复。<br />此功能完全匿名。</span>
     </p>
-    {% else %}
-    <p class="qa-board__desc">
-      <span class="en-only">Questions beyond the latest three on the homepage, newest first. Open one to read the answer and join the likes.</span>
-      <span class="zh-only">首页最新三条之外的提问，按时间倒序排列。点击问题展开查看回答并点赞。</span>
-    </p>
-    {% endif %}
   </header>
 
   {% if qa_ready %}
