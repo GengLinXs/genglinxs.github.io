@@ -39,8 +39,8 @@
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
 {% endif %}
 {% if page.qa_public %}
-<script defer src="{{ base_path }}/assets/js/qa.js"></script>
+<script defer src="{{ base_path }}/assets/js/qa.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
 {% endif %}
 {% if page.qa_admin %}
-<script defer src="{{ base_path }}/assets/js/qa-admin.js"></script>
+<script defer src="{{ base_path }}/assets/js/qa-admin.js?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
 {% endif %}

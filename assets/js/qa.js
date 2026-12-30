@@ -280,7 +280,20 @@
 
   function buildAnonymousAvatar() {
     var avatar = make('span', 'qa-avatar qa-avatar--visitor');
-    avatar.append(icon('fa-solid fa-user'));
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', '16');
+    svg.setAttribute('height', '16');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false');
+    path.setAttribute('fill', 'currentColor');
+    path.setAttribute(
+      'd',
+      'M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z'
+    );
+    svg.append(path);
+    avatar.append(svg);
     return avatar;
   }
 
