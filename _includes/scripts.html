@@ -6,6 +6,7 @@
       document.documentElement.setAttribute('lang', l);
       var label = document.getElementById('lang-label');
       if (label) { label.textContent = (l === 'zh') ? 'EN' : '中文'; }
+      window.dispatchEvent(new CustomEvent('site:langchange', { detail: l }));
     }
     var btn = document.getElementById('lang-toggle');
     if (btn) {
@@ -33,3 +34,13 @@
 {% include analytics.html %}
 
 {% include comments-providers/scripts.html %}
+
+{% if page.qa_public or page.qa_admin %}
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
+{% endif %}
+{% if page.qa_public %}
+<script defer src="{{ base_path }}/assets/js/qa.js"></script>
+{% endif %}
+{% if page.qa_admin %}
+<script defer src="{{ base_path }}/assets/js/qa-admin.js"></script>
+{% endif %}

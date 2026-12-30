@@ -1,0 +1,118 @@
+{% assign qa_mode = include.mode | default: "home" %}
+{% assign qa_limit = include.limit | default: 3 %}
+{% assign qa_offset = include.offset | default: 0 %}
+{% assign qa_url = site.data.qa.supabase_url | default: "" | strip %}
+{% assign qa_key = site.data.qa.supabase_anon_key | default: "" | strip %}
+{% assign qa_ready = false %}
+{% if qa_url != "" and qa_key != "" %}{% assign qa_ready = true %}{% endif %}
+
+<section id="qa" class="qa-board qa-board--{{ qa_mode }}" data-qa-board data-qa-mode="{{ qa_mode }}" data-qa-limit="{{ qa_limit }}" data-qa-offset="{{ qa_offset }}" data-qa-ready="{{ qa_ready }}" data-qa-avatar="{{ '/images/profile.jpg' | relative_url }}">
+  <header class="qa-board__header">
+    <div class="qa-board__eyebrow">
+      <span class="qa-pill">Q&amp;A</span>
+      <span class="qa-board__meta">
+        <span class="en-only">Anonymous &amp; public</span>
+        <span class="zh-only">匿名 · 公开</span>
+      </span>
+    </div>
+    <h2 class="qa-board__title">
+      <span class="en-only">Questions &amp; Answers</span>
+      <span class="zh-only">匿名问答</span>
+    </h2>
+    {% if qa_mode == "home" %}
+    <p class="qa-board__desc">
+      <span class="en-only">Ask me anything anonymously. I'll reply here; the newest three questions appear in this card, and the full archive lives under Blog.</span>
+      <span class="zh-only">无需登录，匿名提问。我会在这里回复；本卡片展示最新三条，全部问答收录在 Blog 页。</span>
+    </p>
+    {% else %}
+    <p class="qa-board__desc">
+      <span class="en-only">Questions beyond the latest three on the homepage, newest first. Open one to read the answer and join the likes.</span>
+      <span class="zh-only">首页最新三条之外的提问，按时间倒序排列。点击问题展开查看回答并点赞。</span>
+    </p>
+    {% endif %}
+  </header>
+
+  {% if qa_ready %}
+    {% if qa_mode == "home" %}
+    <form class="qa-form" data-qa-form novalidate>
+      <label class="qa-form__label" for="qa-question-input">
+        <span class="en-only">Ask a question</span>
+        <span class="zh-only">留言提问</span>
+      </label>
+      <textarea
+        id="qa-question-input"
+        class="qa-form__input"
+        data-qa-input
+        rows="3"
+        maxlength="800"
+        required
+        data-placeholder-en="Ask anything. No account needed..."
+        data-placeholder-zh="有什么想问的？无需登录..."
+      ></textarea>
+      <div class="qa-form__footer">
+        <span class="qa-form__hint">
+          <span class="en-only">Publicly visible. Please don't include private information.</span>
+          <span class="zh-only">留言将公开展示，请勿填写隐私信息。</span>
+        </span>
+        <span class="qa-form__counter" data-qa-char-count>0 / 800</span>
+        <button class="qa-btn qa-btn--primary" type="submit" data-qa-submit>
+          <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+          <span class="en-only">Post anonymously</span>
+          <span class="zh-only">匿名发布</span>
+        </button>
+      </div>
+      <p class="qa-form__status" data-qa-form-status role="status" aria-live="polite"></p>
+    </form>
+    {% endif %}
+
+    <div class="qa-board__feed" data-qa-feed>
+      <div class="qa-board__subhead">
+        <span class="en-only">{% if qa_mode == "home" %}Latest questions{% else %}More questions{% endif %}</span>
+        <span class="zh-only">{% if qa_mode == "home" %}最新提问{% else %}更多提问{% endif %}</span>
+      </div>
+      <div class="qa-list" data-qa-list aria-live="polite">
+        <div class="qa-loading" data-qa-loading>
+          <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+          <span class="en-only">Loading questions…</span>
+          <span class="zh-only">正在加载问答…</span>
+        </div>
+      </div>
+      <p class="qa-empty" data-qa-empty hidden>
+        <i class="fa-regular fa-comments" aria-hidden="true"></i>
+        <span class="en-only">{% if qa_mode == "home" %}No questions yet. Be the first to ask.{% else %}No older questions yet.{% endif %}</span>
+        <span class="zh-only">{% if qa_mode == "home" %}还没有提问，来问第一个问题吧。{% else %}还没有更多提问。{% endif %}</span>
+      </p>
+      <p class="qa-board__status" data-qa-board-status role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="qa-board__footer">
+      {% if qa_mode == "home" %}
+      <a class="qa-text-link" href="/recent-works/#qa">
+        <span class="en-only">More questions</span>
+        <span class="zh-only">更多提问</span>
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      {% else %}
+      <a class="qa-text-link" href="/#qa">
+        <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+        <span class="en-only">Ask a question</span>
+        <span class="zh-only">去提问</span>
+      </a>
+      {% endif %}
+    </div>
+  {% else %}
+    <div class="qa-notice" role="status">
+      <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+      <div>
+        <strong>
+          <span class="en-only">Q&amp;A is being set up</span>
+          <span class="zh-only">问答区正在配置中</span>
+        </strong>
+        <p>
+          <span class="en-only">Anonymous questions and replies will appear here once the backend is connected.</span>
+          <span class="zh-only">连接后端后，就可以在这里匿名提问、回复和点赞。</span>
+        </p>
+      </div>
+    </div>
+  {% endif %}
+</section>

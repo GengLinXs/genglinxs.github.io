@@ -3,6 +3,7 @@ permalink: /recent-works/
 title: "Blog"
 title_zh: "随笔"
 author_profile: true
+qa_public: true
 ---
 
 <div class="en-only blog-intro" markdown="1">
@@ -42,3 +43,5 @@ You can find some of my formatted notes on my personal WeChat official account b
   {% endif %}
 {% endfor %}
 </div>
+
+{% include qa.html mode="archive" limit=200 offset=3 %}

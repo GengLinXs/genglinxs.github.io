@@ -5,6 +5,19 @@
 <!-- Google Search Console verification -->
 <meta name="google-site-verification" content="ZhtmZvqnDS3dMXz86y5Vpk8NoWAIxDfqGpXhUsoyKoc" />
 
+{% if page.qa_admin %}
+<meta name="robots" content="noindex, nofollow, noarchive" />
+{% endif %}
+
+{% if page.qa_public or page.qa_admin %}
+<script id="qa-config" type="application/json">
+{
+  "supabaseUrl": {{ site.data.qa.supabase_url | default: "" | jsonify }},
+  "supabaseAnonKey": {{ site.data.qa.supabase_anon_key | default: "" | jsonify }}
+}
+</script>
+{% endif %}
+
 <!-- Support for Academicons -->
 <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></noscript>

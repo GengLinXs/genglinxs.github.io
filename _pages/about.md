@@ -3,6 +3,7 @@ permalink: /
 title: "Hi! This is Haotian Yang"
 title_zh: "你好！我是杨昊天"
 author_profile: true
+qa_public: true
 redirect_from:
   - /about/
   - /about.html
@@ -149,3 +150,5 @@ Areas that fascinate me include the simulation, design, and optimization of rech
   {% include news-card.html %}
 {% endfor %}
 </div>
+
+{% include qa.html mode="home" limit=3 %}

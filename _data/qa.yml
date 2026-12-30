@@ -1,0 +1,4 @@
+# Public client settings for the anonymous Q&A board.
+# These values are safe to expose in the browser. Never put a service_role key here.
+supabase_url: "https://ihkqcwowxituqgzavlmy.supabase.co"
+supabase_anon_key: "sb_publishable_Mf7ahLpSBfBMqShZdF9ArQ_DVLVqwyO"

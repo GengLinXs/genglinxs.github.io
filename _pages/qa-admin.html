@@ -1,0 +1,100 @@
+---
+permalink: /qa-admin/
+title: "Q&A Admin"
+title_zh: "问答后台"
+author_profile: false
+qa_admin: true
+sitemap: false
+---
+
+{% assign qa_url = site.data.qa.supabase_url | default: "" | strip %}
+{% assign qa_key = site.data.qa.supabase_anon_key | default: "" | strip %}
+{% assign qa_ready = false %}
+{% if qa_url != "" and qa_key != "" %}{% assign qa_ready = true %}{% endif %}
+
+<div class="qa-admin" data-qa-admin>
+  <p class="qa-admin__lead">
+    <span class="en-only">Reply to anonymous questions, remove malicious content, and moderate the Q&amp;A board from this private page.</span>
+    <span class="zh-only">在这里回复匿名提问、删除恶意内容，并管理问答区。</span>
+  </p>
+
+  {% unless qa_ready %}
+  <div class="qa-notice" role="status">
+    <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+    <div>
+      <strong>
+        <span class="en-only">Backend not configured</span>
+        <span class="zh-only">后端尚未配置</span>
+      </strong>
+      <p>
+        <span class="en-only">Add the Supabase Project URL and anon public key to <code>_data/qa.yml</code> first.</span>
+        <span class="zh-only">请先在 <code>_data/qa.yml</code> 中填写 Supabase Project URL 与 anon public key。</span>
+      </p>
+    </div>
+  </div>
+  {% endunless %}
+
+  <div class="qa-admin__auth" data-qa-auth {% unless qa_ready %}hidden{% endunless %}>
+    <div class="qa-admin__auth-icon" aria-hidden="true"><i class="fa-solid fa-lock"></i></div>
+    <h2 class="qa-admin__auth-title">
+      <span class="en-only">Administrator sign in</span>
+      <span class="zh-only">管理员登录</span>
+    </h2>
+    <p class="qa-admin__auth-copy">
+      <span class="en-only">Use the email and password of the account listed in <code>qa_admins</code>.</span>
+      <span class="zh-only">使用已加入 <code>qa_admins</code> 表的管理员邮箱和密码登录。</span>
+    </p>
+    <form class="qa-admin__login-form" data-qa-login-form novalidate>
+      <label>
+        <span class="en-only">Email</span>
+        <span class="zh-only">邮箱</span>
+        <input type="email" name="email" autocomplete="username" required data-qa-login-email data-placeholder-en="you@example.com" data-placeholder-zh="你的邮箱">
+      </label>
+      <label>
+        <span class="en-only">Password</span>
+        <span class="zh-only">密码</span>
+        <input type="password" name="password" autocomplete="current-password" required data-qa-login-password data-placeholder-en="Password" data-placeholder-zh="密码">
+      </label>
+      <button class="qa-btn qa-btn--primary qa-btn--block" type="submit" data-qa-login-submit>
+        <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>
+        <span class="en-only">Sign in</span>
+        <span class="zh-only">登录</span>
+      </button>
+      <p class="qa-admin__status" data-qa-auth-status role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="qa-admin__app" data-qa-app hidden>
+    <div class="qa-admin__toolbar">
+      <div class="qa-admin__identity">
+        <span class="qa-admin__identity-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+        <div>
+          <span class="qa-admin__role">
+            <span class="en-only">Signed in as moderator</span>
+            <span class="zh-only">当前管理员</span>
+          </span>
+          <strong data-qa-admin-email></strong>
+        </div>
+      </div>
+      <button class="qa-btn qa-btn--ghost" type="button" data-qa-logout>
+        <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+        <span class="en-only">Sign out</span>
+        <span class="zh-only">退出登录</span>
+      </button>
+    </div>
+
+    <div class="qa-admin__summary" aria-live="polite">
+      <span><strong data-qa-question-count>0</strong> <span class="en-only">questions</span><span class="zh-only">条提问</span></span>
+      <span><strong data-qa-answer-count>0</strong> <span class="en-only">replies</span><span class="zh-only">条回复</span></span>
+      <span><strong data-qa-unanswered-count>0</strong> <span class="en-only">awaiting a reply</span><span class="zh-only">条待回复</span></span>
+    </div>
+
+    <p class="qa-admin__status" data-qa-admin-status role="status" aria-live="polite"></p>
+    <div class="qa-admin__list" data-qa-admin-list></div>
+    <p class="qa-admin__empty" data-qa-admin-empty hidden>
+      <i class="fa-regular fa-comments" aria-hidden="true"></i>
+      <span class="en-only">No questions yet.</span>
+      <span class="zh-only">还没有提问。</span>
+    </p>
+  </div>
+</div>
