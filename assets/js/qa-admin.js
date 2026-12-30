@@ -315,11 +315,11 @@
     var wrapper = make('div', 'qa-admin__answer');
     var head = make('div', 'qa-admin__answer-head');
     var author = make('div', 'qa-admin__answer-author');
-    var avatar = make('span', 'qa-avatar qa-avatar--author', 'H');
+    var avatar = make('span', 'qa-avatar qa-avatar--visitor');
+    avatar.append(icon('fa-solid fa-user'));
 
     author.append(
       avatar,
-      make('span', 'qa-author__name', t('author')),
       make('span', 'qa-badge', t('authorBadge'))
     );
 

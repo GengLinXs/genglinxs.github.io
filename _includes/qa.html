@@ -6,15 +6,8 @@
 {% assign qa_ready = false %}
 {% if qa_url != "" and qa_key != "" %}{% assign qa_ready = true %}{% endif %}
 
-<section id="qa" class="qa-board qa-board--{{ qa_mode }}" data-qa-board data-qa-mode="{{ qa_mode }}" data-qa-limit="{{ qa_limit }}" data-qa-offset="{{ qa_offset }}" data-qa-ready="{{ qa_ready }}" data-qa-avatar="{{ '/images/profile.jpg' | relative_url }}">
+<section id="qa" class="qa-board qa-board--{{ qa_mode }}" data-qa-board data-qa-mode="{{ qa_mode }}" data-qa-limit="{{ qa_limit }}" data-qa-offset="{{ qa_offset }}" data-qa-ready="{{ qa_ready }}">
   <header class="qa-board__header">
-    <div class="qa-board__eyebrow">
-      <span class="qa-pill">Q&amp;A</span>
-      <span class="qa-board__meta">
-        <span class="en-only">Anonymous &amp; public</span>
-        <span class="zh-only">匿名 · 公开</span>
-      </span>
-    </div>
     <h2 class="qa-board__title">
       <span class="en-only">Questions &amp; Answers</span>
       <span class="zh-only">匿名问答</span>

@@ -278,11 +278,9 @@
     }
   }
 
-  function buildAuthorAvatar(board) {
-    var avatar = make('img', 'qa-avatar qa-avatar--photo');
-    avatar.src = board.dataset.qaAvatar || '';
-    avatar.alt = '';
-    avatar.loading = 'lazy';
+  function buildAnonymousAvatar() {
+    var avatar = make('span', 'qa-avatar qa-avatar--visitor');
+    avatar.append(icon('fa-solid fa-user'));
     return avatar;
   }
 
@@ -292,15 +290,12 @@
 
     if (type === 'answer') {
       author.append(
-        buildAuthorAvatar(board),
-        make('span', 'qa-author__name', t('author')),
+        buildAnonymousAvatar(),
         make('span', 'qa-badge', t('authorBadge'))
       );
     } else {
-      var visitorAvatar = make('span', 'qa-avatar qa-avatar--visitor');
-      visitorAvatar.append(icon('fa-solid fa-user'));
       author.append(
-        visitorAvatar,
+        buildAnonymousAvatar(),
         make('span', 'qa-author__name', t('anonymous'))
       );
     }
