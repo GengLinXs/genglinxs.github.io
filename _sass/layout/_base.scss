@@ -343,12 +343,23 @@ sup {
 }
 
 .page__content .home-intro p:not([style*="center"]),
-.page__content .news-card p:not([style*="center"]) {
+.page__content .news-card p:not([style*="center"]),
+.page__content .blog-intro p:not([style*="center"]),
+.page__content .resources-intro p:not([style*="center"]),
+.page__content .publications-intro p:not([style*="center"]) {
   text-indent: 0;
 }
 
-.page__content .blog-intro p {
-  margin-bottom: 0.5em;
+.page__content .blog-intro p,
+.page__content .resources-intro p,
+.page__content .publications-intro p {
+  margin-bottom: 0.3em;
+}
+
+.page__content .blog-intro > p:first-child,
+.page__content .resources-intro > p:first-child,
+.page__content .publications-intro > p:first-child {
+  margin-top: 0.5em;
 }
 
 li ul,

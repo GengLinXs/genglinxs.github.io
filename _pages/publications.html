@@ -8,8 +8,17 @@ author_profile: true
 
 {% include base_path %}
 
-<p class="en-only">You can also find my articles on <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.researchgate }}">ResearchGate</a>.</p>
-<p class="zh-only">你可以在 <a href="{{ site.author.googlescholar }}">Google Scholar</a> 和 <a href="{{ site.author.researchgate }}">ResearchGate</a> 上找到我的全部工作。</p>
+<div class="en-only publications-intro" markdown="1">
+
+You can also find my articles on [Google Scholar]({{ site.author.googlescholar }}) and [ResearchGate]({{ site.author.researchgate }}).
+
+</div>
+
+<div class="zh-only publications-intro" markdown="1">
+
+你可以在 [Google Scholar]({{ site.author.googlescholar }}) 和 [ResearchGate]({{ site.author.researchgate }}) 上找到我的全部工作。
+
+</div>
 
 {% assign journals = site.publications | where: "pubtype", "journal" | sort: "date" | reverse %}
 {% assign preprints = site.publications | where: "pubtype", "preprint" | sort: "date" | reverse %}
